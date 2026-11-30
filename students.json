@@ -1,0 +1,22 @@
+[
+    {
+        "student_id": "526341",
+        "name": "lahari",
+        "age": 21,
+        "course": "MCA",
+        "gender": "Female",
+        "email": "lahari@gmail.com",
+        "marks": 60,
+        "attendance": 75
+    },
+    {
+        "student_id": "458712",
+        "name": "Raju",
+        "age": 21,
+        "course": "MCA",
+        "gender": "Male",
+        "email": "raju@email.com",
+        "marks": 69,
+        "attendance": 75
+    }
+]
